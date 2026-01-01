@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shreya Chougule | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Calibri", sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+    line-height: 1.8;
+    font-size: 20px;
+}
+
+a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+h1, h2, h3 {
+    letter-spacing: 1px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 8%;
+}
+
+header img {
+    height: 230px;
+    border-radius: 50%;
+    border: 2px solid white;
+    transition: transform 0.4s;
+}
+
+header img:hover {
+    transform: scale(1.06);
+}
+
+.intro h1 {
+    font-size: 3.8rem;
+    font-family: Algerian;
+}
+
+.intro p {
+    font-size: 1.6rem;
+    margin-top: 18px;
+}
+
+nav {
+    text-align: center;
+    padding: 16px;
+    border-top: 1.5px solid white;
+    border-bottom: 1.5px solid white;
+}
+
+nav a {
+    display: inline-block;
+    margin: 6px;
+    padding: 10px 16px;
+    border: 1.5px solid white;
+    border-radius: 6px;
+    font-size: 1.05rem;
+}
+
+nav a:hover {
+    background: white;
+    color: black;
+    transform: scale(1.1);
+}
+
+section {
+    padding: 70px 8%;
+}
+
+section h2 {
+    background: white;
+    color: black;
+    text-align: center;
+    padding: 14px;
+    margin-bottom: 40px;
+    font-size: 2.8rem;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: titleSlide 1s ease forwards;
+}
+
+@keyframes titleSlide {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.about {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.about p {
+    font-size: 1.25rem;
+}
+
+.about img {
+    height: 420px;
+    border-radius: 10px;
+    border: 2px solid white;
+    transition: transform 0.4s;
+}
+
+.about img:hover {
+    transform: scale(1.06);
+}
+
+.edu-item {
+    margin-bottom: 22px;
+    font-size: 1.2rem;
+}
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+}
+
+.skills-box {
+    border: 2px solid white;
+    padding: 25px;
+    border-radius: 8px;
+    transition: transform 0.4s;
+}
+
+.skills-box:hover {
+    transform: scale(1.06);
+}
+
+.skills-box h3 {
+    font-size: 1.7rem;
+    margin-bottom: 12px;
+}
+
+.skills-box ul {
+    font-size: 1.2rem;
+}
+
+.project {
+    border: 2px solid white;
+    padding: 22px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    width: 72%;
+    font-size: 1.25rem;
+    transition: transform 0.4s;
+}
+
+.project:hover {
+    transform: scale(1.06);
+}
+
+.project.right {
+    margin-left: auto;
+}
+
+section p {
+    font-size: 1.25rem;
+}
+
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about {
+        flex-direction: column;
+    }
+
+    .project {
+        width: 100%;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="intro">
+        <h1>Shreya Basavraj Chougule</h1>
+        <p>
+            Technical Enthusiast <br>
+            Passionate About Technology, Creativity, and Problem-Solving
+        </p>
+    </div>
+    <img src="img1.jpeg" alt="Profile Photo">
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#resume">Resume</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="about">
+        <p>
+            I’m Shreya Chougule, a Computer Engineering diploma student with an interest in building clean,
+            user-friendly software solutions. I enjoy working where technology, logic, and design come
+            together to solve real problems.<br><br>
+
+            I have hands-on experience with web technologies, programming fundamentals, databases, and
+            Android development. Alongside this, I have basic exposure to data analysis and have worked
+            with Excel for data cleaning, analysis, and visualization, which has helped me develop an
+            analytical approach to problem-solving.<br><br>
+
+            I am currently seeking an internship opportunity where I can learn under mentorship,
+            strengthen my technical skills, and contribute to real-world projects.
+        </p>
+
+        <img src="img2.jpeg" alt="About Image">
+    </div>
+</section>
+
+<section id="education">
+    <h2>Education & Courses</h2>
+
+    <div class="edu-item">
+        <strong>Diploma in Computer Engineering – 93.80%</strong><br>
+        Government Polytechnic, Pune (2023–2026)
+    </div>
+
+    <div class="edu-item">
+        <strong>SSC – 94.00%</strong><br>
+        St. Mira’s English Medium School (2022–2023)
+    </div>
+
+    <div class="edu-item">
+        <strong>Courses:</strong><br>
+        Data Analysis using Excel – Great Learning<br>
+        UI/UX for Beginners – Great Learning<br>
+        AI Skills Passport - EY and Microsoft
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skills">
+        <div class="skills-box">
+            <h3>Technical Skills</h3>
+            <ul>
+                <li>C, C++, Java, Python</li>
+                <li>Android Development</li>
+                <li>HTML, CSS, JavaScript</li>
+                <li>SQL, Excel Data Analysis</li>
+                <li>Software Engineering, Testing, Cloud & Cyber Basics</li>
+            </ul>
+        </div>
+
+        <div class="skills-box">
+            <h3>Soft Skills</h3>
+            <ul>
+                <li>Problem Solving</li>
+                <li>Communication</li>
+                <li>Teamwork</li>
+                <li>Time Management</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Tech Projects</h2>
+    <div class="project">
+    <strong>Portfolio Website (HTML, CSS)</strong><br>
+    Designed and developed a responsive personal portfolio to showcase skills, projects,
+    and resume using clean HTML structure and modern CSS styling.
+    </div>
+
+    <div class="project right">
+        <strong>Vehicle Sales Performance Analysis (Data Analysis)</strong><br>
+        Analyzed vehicle sales data using Excel to identify trends, compare performance,
+        and generate insights through data cleaning, pivot tables, and charts.
+    </div>
+
+    <div class="project">
+        <strong>Student Result Analysis (Data Analysis)</strong><br>
+        Performed analysis on student result data to evaluate academic performance using
+        Excel functions, filtering, and visual representations.
+    </div>
+
+    <div class="project right">
+        <strong>Tourism DBMS (Oracle SQL)</strong><br>
+        Designed and implemented a relational database for tourism management using Oracle SQL,
+        including table creation, queries, and data retrieval operations.
+    </div>
+
+    <div class="project">
+        <strong>PictoPair – Gaming Platform (Java)</strong><br>
+        Developed a Java-based game focused on logic and user interaction, implementing
+        core programming concepts such as conditionals, loops, and event handling.
+    </div>
+
+    <div class="project right">
+        <strong>PlanIt – Event Management Android App</strong><br>
+        Designed an Android application UI for event planning, focusing on user-friendly
+        navigation and structured screen flow.
+    </div>
+
+    <div class="project">
+        <strong>GrowHub – Personality Development Android App</strong><br>
+        Created an Android application concept aimed at personal growth, with emphasis on
+        intuitive UI design and organized content presentation.
+    </div>
+
+    <div class="project right">
+        <strong>Supermarket Billing System (C)</strong><br>
+        Built a console-based billing system using C to manage product entries, calculate totals,
+        and generate customer bills using structured programming.
+    </div>
+
+    <div class="project">
+        <strong>Quiz Application (C)</strong><br>
+        Developed a quiz application using C that handles user input, evaluates answers,
+        and displays scores using control structures.
+    </div>
+
+    <div class="project right">
+        <strong>Legal Complaint Register (C++)</strong><br>
+        Implemented a complaint management system using C++ to register, store, and retrieve
+        legal complaints using object-oriented concepts.
+    </div>
+
+    <div class="project">
+        <strong>Task Management UI (JavaScript)</strong><br>
+        Designed a task management user interface using JavaScript to add, display,
+        and organize tasks with basic DOM manipulation.
+    </div>
+
+    <div class="project right">
+        <strong>Hospital Website UI (HTML, CSS)</strong><br>
+        Designed a responsive website interface for a hospital system focusing on layout,
+        accessibility, and clear information structure.
+    </div>
+
+</section>
+
+<section id="resume">
+    <h2>Resume</h2>
+
+    <div class="resume-box">
+        <p>
+            You can view or download my updated resume using the options below.
+        </p>
+
+        <div class="resume-buttons">
+            <a href="Shreya Chougule CV.pdf" target="_blank" class="resume-btn">
+                👁️ View Resume
+            </a><br>
+
+            <a href="Shreya Chougule CV.pdf" download class="resume-btn">
+                ⬇️ Download Resume
+            </a>
+        </div>
+    </div>
+</section>
+
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>
+        📞 +91 95613 70618 <br>
+        📧 shreyabchougule02@gmail.com <br>
+        💻 GitHub: Shreya-Chougule
+    </p>
+</section>
+
+</body>
+</html>
